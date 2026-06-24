@@ -1,0 +1,36 @@
+<svg aria-hidden="true" style="position: absolute; width: 0; height: 0; overflow: hidden;" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+<symbol id="icon-Rectangle-28" viewBox="0 0 24 22">
+<rect x="0"  y="0"  width="6" height="6" fill="#c8c8c8" style="fill: var(--color1, #c8c8c8)"/>
+<rect x="9"  y="0"  width="6" height="6" fill="#c8c8c8" style="fill: var(--color1, #c8c8c8)"/>
+<rect x="18" y="0"  width="6" height="6" fill="#c8c8c8" style="fill: var(--color1, #c8c8c8)"/>
+<rect x="0"  y="8"  width="6" height="6" fill="#c8c8c8" style="fill: var(--color1, #c8c8c8)"/>
+<rect x="9"  y="8"  width="6" height="6" fill="#c8c8c8" style="fill: var(--color1, #c8c8c8)"/>
+<rect x="18" y="8"  width="6" height="6" fill="#c8c8c8" style="fill: var(--color1, #c8c8c8)"/>
+<rect x="0"  y="16" width="6" height="6" fill="#c8c8c8" style="fill: var(--color1, #c8c8c8)"/>
+<rect x="9"  y="16" width="6" height="6" fill="#c8c8c8" style="fill: var(--color1, #c8c8c8)"/>
+<rect x="18" y="16" width="6" height="6" fill="#c8c8c8" style="fill: var(--color1, #c8c8c8)"/>
+</symbol>
+<symbol id="icon-Group-13" viewBox="0 0 32 32">
+<path fill="#c8c7c7" style="fill: var(--color2, #c8c7c7)" d="M0 1.333h8v8h-8v-8z"></path>
+<path fill="#c8c7c7" style="fill: var(--color2, #c8c7c7)" d="M0 12h8v8h-8v-8z"></path>
+<path fill="#c8c7c7" style="fill: var(--color2, #c8c7c7)" d="M0 22.667h8v8h-8v-8z"></path>
+<path fill="#c8c7c7" style="fill: var(--color2, #c8c7c7)" d="M12 14.667h20v2.667h-20v-2.667z"></path>
+<path fill="#c8c7c7" style="fill: var(--color2, #c8c7c7)" d="M12 25.333h20v2.667h-20v-2.667z"></path>
+<path fill="#c8c7c7" style="fill: var(--color2, #c8c7c7)" d="M12 4h20v2.667h-20v-2.667z"></path>
+</symbol>
+<symbol id="icon-bx_bx-calendar" viewBox="0 0 32 32">
+<path fill="#5f5f5f" style="fill: var(--color3, #5f5f5f)" d="M9.333 14.667h2.667v2.667h-2.667v-2.667zM9.333 20h2.667v2.667h-2.667v-2.667zM14.667 14.667h2.667v2.667h-2.667v-2.667zM14.667 20h2.667v2.667h-2.667v-2.667zM20 14.667h2.667v2.667h-2.667v-2.667zM20 20h2.667v2.667h-2.667v-2.667z"></path>
+<path fill="#5f5f5f" style="fill: var(--color3, #5f5f5f)" d="M6.667 29.333h18.667c1.471 0 2.667-1.196 2.667-2.667v-18.667c0-1.471-1.196-2.667-2.667-2.667h-2.667v-2.667h-2.667v2.667h-8v-2.667h-2.667v2.667h-2.667c-1.471 0-2.667 1.196-2.667 2.667v18.667c0 1.471 1.196 2.667 2.667 2.667zM25.333 10.667l0.001 16h-18.668v-16h18.667z"></path>
+</symbol>
+<symbol id="icon-Vector-1" viewBox="0 0 32 32">
+<path fill="#5f5f5f" style="fill: var(--color3, #5f5f5f)" d="M30.17 26.399l-11.314-11.314 11.314-11.314-3.771-3.771-11.314 11.314-11.314-11.314-3.771 3.771 11.314 11.314-11.314 11.314 3.771 3.771 11.314-11.314 11.314 11.314 3.771-3.771z"></path>
+</symbol>
+<symbol id="icon-Vector" viewBox="0 0 32 32">
+<path d="M32 3.2c0-1.76-1.44-3.2-3.2-3.2h-25.6c-1.76 0-3.2 1.44-3.2 3.2v19.2c0 1.76 1.44 3.2 3.2 3.2h22.4l6.4 6.4v-28.8z"></path>
+</symbol>
+<symbol id="icon-Group" viewBox="0 0 32 32">
+<path d="M0 9.708c-0-1.148 0.228-2.285 0.673-3.344s1.095-2.018 1.914-2.823c0.819-0.804 1.791-1.437 2.858-1.862s2.208-0.632 3.356-0.611c1.358-0.007 2.703 0.274 3.944 0.826s2.351 1.361 3.256 2.374c0.905-1.013 2.015-1.822 3.256-2.374s2.586-0.833 3.944-0.826c1.148-0.021 2.289 0.186 3.356 0.611s2.038 1.058 2.858 1.862c0.819 0.804 1.47 1.764 1.914 2.823s0.673 2.196 0.673 3.344c0 8.57-10.207 15.040-16 20.16-5.781-5.163-16-11.584-16-20.16z"></path>
+</symbol>
+</defs>
+</svg>

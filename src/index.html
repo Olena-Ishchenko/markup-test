@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>monblanproject</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div id="svg-sprite" style="display:none;"></div>
+
+<div class="page-wrapper">
+
+  <div class="blob-left">
+    <img src="images/Vector 1.png" alt="" />
+  </div>
+  <div class="blob-right">
+    <img src="images/Vector 2.png" alt="" />
+  </div>
+
+  <div class="container">
+
+    <header class="profile-header">
+      <div class="header-inner">
+
+        <div class="profile-logo">
+          <img src="images/Group 1.png" alt="monblanproject logo" />
+        </div>
+
+        <div class="profile-info">
+
+          <div class="profile-name-row">
+            <h1 class="profile-name">monblanproject</h1>
+            <span class="start-badge">Start on 17-02-2016</span>
+          </div>
+
+          <div class="profile-stats">
+            <span><strong>870</strong> posts</span>
+            <span><strong>11,787</strong> followers</span>
+            <span><strong>112</strong> following</span>
+          </div>
+
+          <div class="date-filter">
+            <span class="date-filter-label">Date</span>
+
+            <div class="datepicker-wrap">
+              <input id="date-from" type="text" placeholder="from" aria-label="Date from" readonly />
+              <button type="button" class="datepicker-clear" id="clear-from" title="Clear">
+                <svg class="icon" width="12" height="12"><use href="#icon-Vector-1"></use></svg>
+              </button>
+              <span class="datepicker-icon">
+                <svg class="icon" width="16" height="16"><use href="#icon-bx_bx-calendar"></use></svg>
+              </span>
+            </div>
+
+            <div class="datepicker-wrap">
+              <input id="date-to" type="text" placeholder="to" aria-label="Date to" readonly />
+              <button type="button" class="datepicker-clear" id="clear-to" title="Clear">
+                <svg class="icon" width="12" height="12"><use href="#icon-Vector-1"></use></svg>
+              </button>
+              <span class="datepicker-icon">
+                <svg class="icon" width="16" height="16"><use href="#icon-bx_bx-calendar"></use></svg>
+              </span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </header>
+
+    <main class="content">
+
+      <div class="toolbar">
+        <div class="view-toggle">
+          <button class="view-btn is-active" data-view="grid" title="Grid">
+            <svg class="icon" width="24" height="22"><use href="#icon-Rectangle-28"></use></svg>
+          </button>
+          <button class="view-btn" data-view="list" title="List">
+            <svg class="icon" width="24" height="22"><use href="#icon-Group-13"></use></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="posts-container is-grid" id="posts-container"></div>
+
+      <div class="load-more-wrap">
+        <button class="load-more-btn" id="load-more-btn">LOAD MORE</button>
+      </div>
+
+    </main>
+
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+<script src="js/app.js"></script>
+<script>
+  fetch('images/symbol-defs.svg', { cache: 'no-store' })
+    .then(r => r.text())
+    .then(svg => {
+      document.getElementById('svg-sprite').innerHTML = svg;
+    })
+    .catch(() => console.warn('SVG sprite failed to load'));
+</script>
+
+</body>
+</html>

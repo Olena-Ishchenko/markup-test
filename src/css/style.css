@@ -1,0 +1,580 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500&family=Roboto:wght@400;700&display=swap');
+
+@property --color1 {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #C8C7C7;
+}
+
+@property --color2 {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #C8C7C7;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-accent: #3D8EDA;
+  --color-text: #000000;
+  --color-text-muted: #999999;
+  --color-bg-page: #E5E5E5;
+  --color-white: #ffffff;
+  --font-title: 'Montserrat', sans-serif;
+  --font-body: 'Roboto', sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg-page);
+  color: var(--color-text);
+  min-height: 100vh;
+}
+
+/* ─── Layout ──────────────────────────────────── */
+
+.page-wrapper {
+  position: relative;
+  max-width: 1440px;
+  margin: 0 auto;
+  overflow-x: hidden;
+  padding-bottom: 42px;
+}
+
+.container {
+  position: relative;
+  width: 100%;
+}
+
+.content {
+  padding-top: 18px;
+}
+
+/* ─── Blobs ───────────────────────────────────── */
+
+.blob-left,
+.blob-right {
+  position: absolute;
+  top: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.blob-left { left: -35px; top: -20px; }
+.blob-right { right: 0; top: 686px; }
+
+.blob-left img {
+  display: block;
+  width: 689px;
+  max-width: 48vw;
+  mix-blend-mode: multiply;
+}
+
+.blob-right img {
+  display: block;
+  max-width: 315px;
+  mix-blend-mode: multiply;
+}
+
+/* ─── Header ──────────────────────────────────── */
+
+.profile-header {
+  background: rgba(255, 255, 255, 0.67);
+  box-shadow:
+    inset 0 12px 24px rgba(0, 0, 0, 0.12),
+    0 4px 24px rgba(0, 0, 0, 0.12);
+}
+
+.header-inner {
+  display: flex;
+  align-items: flex-start;
+  gap: 86px;
+  padding: 6px 16px 28px 379px;
+}
+
+.profile-logo {
+  flex-shrink: 0;
+  width: 138px;
+  height: 138px;
+}
+
+.profile-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 27px;
+}
+
+/* Name row */
+
+.profile-name-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.profile-name {
+  font-family: var(--font-title);
+  font-weight: 500;
+  font-size: 22px;
+  letter-spacing: -0.01em;
+  color: var(--color-text);
+}
+
+.start-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 135px;
+  height: 28px;
+  border: 1px solid var(--color-accent);
+  border-radius: 2px;
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--color-accent);
+  white-space: nowrap;
+}
+
+/* Stats */
+
+.profile-stats {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font-size: 14px;
+}
+
+.profile-stats span strong {
+  font-weight: 700;
+}
+
+/* Date filter */
+
+.date-filter {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 11px;
+}
+
+.date-filter-label {
+  font-size: 16px;
+}
+
+.datepicker-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+  width: 162px;
+}
+
+.datepicker-wrap input {
+  width: 162px;
+  height: 28px;
+  padding: 0 60px 0 8px;
+  border: 1px solid #DEDEDE;
+  border-radius: 4px;
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--color-text);
+  outline: none;
+  cursor: pointer;
+  background: var(--color-white);
+}
+
+.datepicker-wrap input::placeholder {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 400;
+  color: #636264;
+}
+
+.datepicker-clear {
+  position: absolute;
+  right: 24px;
+  cursor: pointer;
+  color: #5F5F5F;
+  display: flex;
+  align-items: center;
+  border: none;
+  padding: 0;
+}
+
+.datepicker-clear:hover { color: #333; }
+
+.datepicker-icon {
+  position: absolute;
+  right: 0;
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+  color: #5F5F5F;
+  border-radius: 0 4px 4px 0;
+}
+
+.datepicker-clear,
+.datepicker-icon {
+  width: 24px;
+  height: 100%;
+  justify-content: center;
+  background: #E5E5E5;
+}
+
+.datepicker-clear .icon {
+  width: 14px;
+  height: 14px;
+}
+
+.datepicker-icon .icon {
+  width: 18px;
+  height: 20px;
+}
+
+/* ─── Toolbar ────────────────────────────────── */
+
+.toolbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 836px;
+  margin: 0 auto 23px;
+}
+
+.view-toggle {
+  display: flex;
+  gap: 6px;
+}
+
+.view-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 22px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  --color1: #C8C7C7;
+  --color2: #C8C7C7;
+  transition: --color1 0.15s, --color2 0.15s;
+}
+
+.view-btn.is-active,
+.view-btn:hover {
+  --color1: #3D8EDA;
+  --color2: #3D8EDA;
+}
+
+/* ─── Posts — Grid ───────────────────────────── */
+
+.posts-container.is-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 203px);
+  gap: 8px;
+  justify-content: center;
+  padding-bottom: 16px;
+}
+
+.posts-container.is-grid .post-item {
+  display: flex;
+  flex-direction: column;
+  width: 203px;
+  height: 341px;
+  overflow: hidden;
+  background: var(--color-white);
+}
+
+.posts-container.is-grid .post-thumb {
+  flex-shrink: 0;
+  width: 203px;
+  height: 203px;
+  overflow: hidden;
+}
+
+.posts-container.is-grid .post-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.posts-container.is-grid .post-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  row-gap: 8px;
+  padding: 12px 12px 0 12px;
+}
+
+.posts-container.is-grid .post-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.posts-container.is-grid .post-col--upload {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: 16px;
+}
+
+.posts-container.is-grid .post-col-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* ─── Posts — List ───────────────────────────── */
+
+.posts-container.is-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 836px;
+  margin: 0 auto;
+  background: var(--color-bg-page);
+}
+
+.posts-container.is-list .post-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  height: 86px;
+  padding: 0 16px;
+  background: var(--color-white);
+}
+
+.posts-container.is-list .post-thumb {
+  flex-shrink: 0;
+  width: 86px;
+  height: 86px;
+  overflow: hidden;
+}
+
+.posts-container.is-list .post-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.posts-container.is-list .post-body {
+  display: flex;
+  align-items: flex-start;
+  flex: 1;
+  padding-top: 16px;
+}
+
+.posts-container.is-list .post-col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.posts-container.is-list .post-col-stats {
+  display: flex;
+  gap: 18px;
+}
+
+.posts-container.is-list .post-col--upload {
+  align-items: flex-end;
+}
+
+/* ─── Post shared ────────────────────────────── */
+
+.post-col-label {
+  font-size: 13px;
+}
+
+.post-col-date {
+  font-family: var(--font-body);
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+}
+
+.icon {
+  display: inline-block;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.icon-heart,
+.icon-comment {
+  vertical-align: middle;
+}
+
+
+.posts-container.is-list .post-col-label,
+.posts-container.is-list .post-col-date {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.posts-container.is-list .stat {
+  font-size: 14px;
+  font-weight: 500;
+  gap: 6px;
+}
+
+
+.posts-container.is-grid .post-col-label {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.posts-container.is-grid .post-col--upload .post-col-label {
+  font-size: 14px;
+}
+
+.posts-container.is-grid .post-col-date {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.posts-container.is-grid .stat {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+/* ─── Empty state ───────────────────────────── */
+
+.no-results {
+  width: 100%;
+  padding: 48px 16px;
+  text-align: center;
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+/* ─── Load More ──────────────────────────────── */
+
+.load-more-wrap {
+  display: flex;
+  justify-content: center;
+  padding: 33px 16px 24px;
+}
+
+.load-more-btn {
+  width: 111px;
+  height: 28px;
+  border: 1px solid #929292;
+  border-radius: 14px;
+  background: none;
+  font-family: var(--font-body);
+  font-size: 11px;
+  font-weight: 500;
+  color: #929292;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.load-more-btn:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+/* ─── Responsive ──────────────────────────────── */
+
+@media (max-width: 1024px) {
+  .header-inner {
+    padding: 6px 16px 28px 26%;
+  }
+}
+
+@media (max-width: 836px) {
+  .blob-left { display: none; }
+
+  .header-inner {
+    padding: 6px 24px 28px 24px;
+    gap: 24px;
+  }
+
+  .toolbar {
+    width: 100%;
+    padding: 0 16px;
+  }
+
+  .posts-container.is-grid {
+    grid-template-columns: repeat(3, 203px);
+  }
+
+  .posts-container.is-list {
+    width: 100%;
+    padding: 0 16px;
+  }
+}
+
+@media (max-width: 630px) {
+  .blob-right { display: none; }
+
+  .posts-container.is-grid {
+    grid-template-columns: repeat(2, 203px);
+  }
+}
+
+@media (max-width: 480px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px;
+  }
+
+  .profile-logo {
+    width: 80px;
+    height: 80px;
+  }
+
+  .profile-name { font-size: 20px; }
+
+  .profile-stats {
+    gap: 12px;
+    font-size: 13px;
+    flex-wrap: wrap;
+  }
+
+  .date-filter {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .datepicker-wrap input { width: 130px; }
+
+  .posts-container.is-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .posts-container.is-list .post-body {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .posts-container.is-list .post-col--upload {
+    margin-left: 0;
+  }
+}
